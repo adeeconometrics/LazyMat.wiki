@@ -35,3 +35,5 @@ Testing:
 Features
 - Proxy class for late binding and deferred execution: this should cast to matrix type
 - Vector and Scalar interoperability
+- UnaryExpr factory
+- `std::array<std::array<T,N>,N>` matrix class
