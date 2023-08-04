@@ -2,7 +2,6 @@ Welcome to the LazyMat wiki!
 
 This contains the backlog refinement plans for this project.
 
----
 Features to work on
 - [ ] Proxy class for late binding and deferred execution: this should cast to matrix type
 - [ ] Vector and Scalar interoperability
