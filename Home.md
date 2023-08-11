@@ -8,6 +8,9 @@ Features to work on
 - [ ] UnaryExpr factory
 - [ ] support vectorized operations
 - [ ] matrix types and template specialization
+- [ ] efficient constructor injection for `std::array`, `std::vector`, and `std::initializer_list<std::initializer_list>` types
+  - Avoid temporaries
+  - Add proper static assertions and implement fail-first
 - [x] support for large array objects (beyond 256x256)
   - [x] resolve stack and heap overflow
 
