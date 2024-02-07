@@ -6,8 +6,8 @@ Features to work on
 - [ ] Proxy class for late binding and deferred execution: this should cast to matrix type
 - [ ] Vector and Scalar interoperability
 - [ ] UnaryExpr factory
-- [ ] support vectorized operations
-- [ ] matrix types and template specialization
+- [x] support vectorized operations
+- [x] matrix types and template specialization
 - [ ] efficient constructor injection for `std::array`, `std::vector`, and `std::initializer_list<std::initializer_list>` types
   - Avoid temporaries
   - Add proper static assertions and implement fail-first
